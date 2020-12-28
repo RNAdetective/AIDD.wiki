@@ -1,1 +1,2 @@
-Welcome to the AIDD wiki!
+How to download AIDD VM and run AIDD pipeline.
+
