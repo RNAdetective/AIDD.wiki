@@ -46,43 +46,15 @@ If you have already run AIDD and have the directories setup then you can continu
 
 If you have already run AIDD and have the directories setup then you can continue with the instructions if not then you need to run AIDD by double clicking the icon and on the first promt enter the directories. This will create them and then you can move the correct files as instructed below.
 
-* To run ANOVA analysis for each column as a variable by up to three conditions stored in the PHENO_DATA.csv file on the desktop.
-	* Step 1: Fill out pheno_data.csv file for your experiment
-		* Step 2: Place count_matrix.csv file into the desktop folder put_counts_here
-		* Step 3: copy and paste the following into the terminal
-		```
-		cd /media/sf_AIDD/path/to/AIDDresults
-		bash /home/user/AIDD/AIDD/ExToolset/ExToolsetANOVA.sh name_count_matrix.csv
-		```
- * To create guttman matrix by itself from vcf files (option still in beta testing)
+ * To create guttman matrix by itself from vcf files
 	* Step 1: Make sure to place files labeled with SRRXXXXXXXfiltered_snps_finalAnnADARediting.vcf in the ~/raw_data/snpEff directory
-		* Step 2: Fill out PHENO_DATA.csv file on desktop
-		* Step 3: copy and paste the following into the terminal
-		```
-		bash /home/user/AIDD/AIDD/ExToolsetExcitome.sh
-		```
- * To create editing frequency matrix by itself from bam files (option still in beta testing)
-	* Step 1: Make sure to place files labeled with SRRXXXXXXX.bam in the ~/raw_data/bam_files directory
 	* Step 2: Fill out PHENO_DATA.csv file on desktop
-	* Step 3: copy and paste the following into the terminal
-	```
-	bash /home/user/AIDD/AIDD/ExToolsetRF.sh
-	```
-		
- * To run guttman (option still in beta testing)
-	* Step 1: Fill out PHENO_DATA.csv file for your experiment
-	* Step 2: Place count_matrix.csv file into the desktop folder put_counts_here
-	* Step 3: copy and paste the following into the terminal
-	```
-	cd /media/sf_AIDD/path/to/AIDDresults
-	bash /home/user/AIDD/AIDD/ExToolset/ExToolsetExcitome.sh name_count_matrix.csv
-	```
- * to run random forest (option still in beta testing)
-	* Step 1: Fill out PHENO_DATA.csv file for your experiment
-	* Step 2: Place count_matrix.csv file into the desktop folder put_counts_here
-	* Step 3: copy and paste the following into the terminal
-	```
-	cd /media/sf_AIDD/path/to/AIDDresults
-	bash /home/user/AIDD/AIDD/ExToolset/ExToolsetRF.sh name_count_matrix.csv
-	```		
-___
+	* Step 3: double click ExToolset Guttman on the desktop
+
+ * To create editing frequency matrix by itself from bam files
+	* Step 1: Make sure to place files labeled with SRRXXXXXXX.bam in the ~/raw_data/bam_files directory
+	* Step 2: Make sure to place final vcf files SRRXXXXXXXfinalAll.vcf in the ~/raw_data/vcf_files directory
+	* Step 3: Fill out PHENO_DATA.csv file on desktop
+	* Step 4: double click ExToolset BaseCounts
+
+__
