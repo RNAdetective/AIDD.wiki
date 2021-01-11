@@ -5,14 +5,10 @@ To access double click run AIDD and answer options to the first prompt.
 	* If you want to download sequences from SRA database by their SRAnumber enter yes
 	* If you want to supply your own .fastq files and will supply those file enter no
 	* If you enter option no you will be asked to supply the directory these files are located in.
- 
-2. Do yo have bulk RNAseq data or single cell RNAseq data? Please choose from the following:
-	* If you want to use bulk RNAseq data enter bulk
-	* If you want to use single cell RNA seq data enter single
 
-3. Do you have standard mRNA library prep selecting for poly-A tails (mRNA) or microRNA (miRNA)? Please choose from the following:
-	* If you have standard library prep for mRNA with your data enter mRNA
-	* If you have micro RNA dataset enter miRNA
+2. Whould you like to save intermediate sra files? Please choose from the following. Yes or No
+
+3. Would you like to save intermediate fastq files? Please choose from the following. Yes or No
 
 4. Please enter library layout type. Please choose one of the following
 	* If you have paired end reads data enter paired
@@ -34,14 +30,7 @@ To access double click run AIDD and answer options to the first prompt.
 	* If you would like to use cufflinks for assembly enter cufflinks
 		* This is the recommended assembler for STAR and BOWTIE2
 
-7. Would you like to do variant calling for RNAediting prediction at this time? Please choose one of the following
-	* If you would like to do variant calling for editome exploration enter yes
-	* If you would like to not do variant calling enter no
-		* This will still prep zipped file with bam files and proper directory structure to then run variant calling at a different time.
-		* This is recommended when you have single reads.
+7. Which organism are you using
+	* You can choose between human or mouse.
 
-8. Do you want to start at the beginning or do you want to start with variant calling? Please choose one of the following
-	* If you want to do alignemnt and asembly and are starting from raw sra or fastq files enter beginning
-	* If you ran AIDD at a different time or have pre-aligned and assembled bam files enter variantcalling
-		* You will then be prompted to enter the directory of those bam files 
 ___
